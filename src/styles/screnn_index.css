@@ -1,0 +1,118 @@
+.index.containers {
+    padding: 20px 30px;
+    margin-bottom: 20px;
+}
+
+
+/**Contenedor #1*/
+.index.container1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+.index.container1 h1 {
+    font-size: 40px;
+    font-weight: 900;
+    max-width: 60%;
+    color: #274754;
+    width: 80%
+}
+
+.index.container1>div {
+    display: flex;
+    flex-direction: row;
+    background-color: #FFFFFF;
+    padding-inline: 6px;
+    border-radius: 8px;
+}
+
+.index.container1 .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 16px;
+    width: 100px;
+    border-radius: 10px;
+    margin-block: 20px;
+}
+
+.index.container1 .content span {
+    font-weight: 700;
+
+}
+
+
+/**Contenedor #2*/
+.index.container2 {
+    display: flex;
+    height: 46vh;
+    overflow: hidden;
+    position: relative;
+    padding: 0px;
+    margin: 0px 30px;
+    border-radius: 10px;
+
+}
+
+.index.container2 .cntd {
+    padding: 20px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 40px;
+}
+
+
+/**Contenedor #3*/
+
+.index.container3 {
+    align-items: center;
+}
+
+.index.container3 .categoria {
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.index.container3 .item_ctgr {
+    border: 1px solid;
+    width: 180px;
+    height: 100px;
+    border-radius: 6px;
+    padding: 12px 14px;
+    align-items: center;
+    justify-content: space-between;
+    border-style: none;
+}
+
+.index.container3 .item_ctgr.item_1:hover {
+    box-shadow: 0px 0px 3px #2563EB;
+}
+
+.index.container3 .item_ctgr.item_2:hover {
+    box-shadow: 0px 0px 3px #059669;
+}
+
+.index.container3 .item_ctgr.item_3:hover {
+    box-shadow: 0px 0px 3px #D97706;
+}
+
+.index.container3 .item_ctgr.item_4:hover {
+    box-shadow: 0px 0px 3px #7C3AED;
+}
+
+
+
+/**Contenedor #4*/
+.index.container4 .btn-h2 * {
+    transition-duration: 400ms;
+    
+}
+
+.index.container4 .btn-h2:hover h2 {
+    color: #2563EB;
+}

@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Sedan+SC&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+/*
+
+.source-sans-3-<uniquifier> {
+  font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.sedan-sc-regular {
+  font-family: "Sedan SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*/
+
+* {
+  font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: #171717;
+  margin: 0px;
+  padding: 0px;
+  gap:8px;
+  font-size: 14px;
+
+}
+
+
+body {
+  background-color: #f3f2f2;
+}
+
+h1 {
+  font-family: "Sedan SC", serif;
+  font-weight: 400;
+  text-transform: capitalize;
+  
+}
+
+h2 {
+  font-size: 24px;
+
+}
+
+h3 {
+  font-size: 18px;
+}
+
+button,
+a {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+
+.text_muted {
+  color: #737373;
+}
+
+.text_pop {
+  color:#F4F4F5;
+}
+
+
+.center_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+

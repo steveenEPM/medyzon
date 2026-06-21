@@ -1,0 +1,147 @@
+.catalog {
+    width: 210px;
+    height: 212px;
+    padding:12px 16px;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3px;
+    background-color: #FBFBFB;
+    box-shadow: 0px 0px 3px gray;
+}
+
+
+.catalog .animated-button {
+    transform: translateX(-20px);
+}
+
+
+.catalog .btn_send {
+    width: 30px;
+    height: 30px;
+    border-style: none;
+    border-radius: 10px;
+    background-color: #2A9D90;
+}
+/*
+.catalog #section1 {
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.catalog #section1 div:nth-child(1) {
+    position: absolute;
+    z-index: 2;
+
+    margin-bottom: 12%;
+    margin-right: 4%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.catalog #section1 div:nth-child(1) span {
+    font-size: 12px;
+    padding: 6px 8px;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+
+}
+
+.catalog #section1 div:nth-child(1) span.is_new {
+    background-color: #0070FF;
+}
+
+.catalog #section1 div:nth-child(1) span.available {
+    background-color: #29AB87;
+}
+
+
+
+.catalog #section2 {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    height: 40%;
+    align-items: flex-start;
+}
+
+.catalog #section2>span:nth-child(1) {
+    padding: 6px 8px;
+    align-self: flex-start;
+    border-radius: 3px;
+    font-weight: bold;
+
+    font-size: 14px;
+    border-radius: 6px;
+    border-style: none;
+    text-transform: capitalize;
+}
+
+
+.catalog #section2 span.category {
+    color: #FEFEFF;
+}
+
+.catalog #section2 span.equipos {
+    background-color: #0071d4;
+}
+
+.catalog #section2 span.insumos {
+    background-color: #e400f5;
+}
+
+
+.catalog #section2 span.otc {
+    background-color: #f57200;
+}
+
+
+.catalog #section2 span.dispositivos {
+    background-color: #00f500;
+}
+
+
+.catalog #section2 .actions {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 12px;
+
+}
+
+.catalog #section2 .actions button {
+    padding: 6px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 10px;
+    border-style: none;
+
+}
+
+.catalog #section2 .actions button:nth-child(1) {
+    flex: 1;
+    background-color: #FEFEFF;
+    box-shadow: 0px 0px 2px black;
+}
+
+.catalog #section2 .actions button:nth-child(2) {
+    background-color: #00A86B;
+}
+
+
+@media (max-width:400px) {
+    .catalog #section1 div:nth-child(1) {
+        margin-bottom: 160px;
+        margin-right: 24px;
+
+    }
+}*/

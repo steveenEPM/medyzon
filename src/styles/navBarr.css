@@ -1,0 +1,28 @@
+.navBarTop {
+    position:fixed;
+    width: 97%;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #FFFFFF;
+    top: 0;
+    z-index: 10;
+}
+.navBarTop a.group1 {
+    padding-inline: 16px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.navBarTop a.group1.active span {
+    opacity: 1;
+}
+
+.navBarTop a.group1 span {
+    opacity: 0.5;
+}
+
+.navBarTop a.group1  div {
+    transition-duration: 500ms;
+}

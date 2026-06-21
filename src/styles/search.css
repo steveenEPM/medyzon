@@ -1,0 +1,30 @@
+.search_container {
+    display: inline-flex;
+    height: 40px;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 8px;
+    gap: 6px;
+    padding-left: 10px;
+    background-color: rgba(0, 0, 0, 0.05);
+    width: 100%;
+
+}
+
+
+
+.search_container input {
+    border: none;
+    outline: none;
+    /* Quita el borde azul al hacer clic */
+    width: 100%;
+    padding: 8px 0px;
+    font-size: 16px;
+    background-color: transparent;
+}
+
+
+/* Para que el borde cambie en el contenedor cuando el input está activo */
+.search_container.active {
+    box-shadow: 0px 0px 3px #2563EB;
+}

@@ -1,0 +1,85 @@
+.animate-infinite {
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes fadeOutRight {
+    from {
+        opacity: 0;
+        transform: translateX(0px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(50px);
+    }
+}
+
+.fade-out-right {
+    animation-name: fadeOutRight;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+
+
+
+/* Definición de la animación */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px); /* Empieza 20px más arriba */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* Termina en su posición original */
+  }
+}
+
+/* Clase que aplica la animación */
+.fade-in-down {
+  animation-name: fadeInDown;
+  animation-duration: 0.5s;       /* Duración de la animación */
+  animation-timing-function: ease-out; /* Movimiento suave al final */
+  animation-fill-mode: forwards;  /* Hace que el elemento se quede en su estado final */
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+
+.fade-in-left {
+    animation-name: fadeInLeft;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.fade-in {
+    animation-name: fadeIn;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+

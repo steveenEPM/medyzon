@@ -1,0 +1,70 @@
+.catalogs.containers {
+    padding: 10px 30px;
+    margin-bottom: 10px;
+}
+
+.catalogs.container1 button {
+    background-color: transparent;
+    border-radius: 180px;
+}
+
+.catalogs.container1 button:hover {
+    background-color: white;
+}
+
+.catalogs.containers .ctnr1 h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.catalogs.container2 .ctnrs {
+    background-color: #FFFFFF;
+    padding: 12px 12px;
+    box-shadow: 0px 0px 1px grey;
+    border-radius: 10px;
+    border-style: none;
+}
+
+.catalogs.container2 .ctnr1 {
+    width: 15vw;
+}
+
+.catalogs.container2 .ctnr1 .circle {
+    width: 10px;
+    height: 10px;
+    border-style: none;
+    background-color: #F5F5F5;
+    z-index: 1;
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    border-radius: 30;
+    transition-duration: 900ms;
+
+}
+
+.catalogs.container2 .ctnr1 .circle.active {
+    transform: scale(20);
+    background-color: #acbfe5;
+
+}
+
+
+.catalogs.container2 .ctnr1 button.item-category {
+    text-transform: capitalize;
+    padding: 8px 16px;
+    border-style: none;
+    border-radius: 4px;
+    /* En CSS es necesario especificar la unidad (px) */
+    background-color: #F5F5F5;
+    font-size: 11px;
+    transition-duration: 0.5s;
+    transform: 500ms;
+}
+
+
+.catalogs.container2 .ctnr1 button.item-category.active {
+    background-color: #acbfe5;
+}
+
+.catalogs.container2 .ctnr2 {}

@@ -1,0 +1,10 @@
+/* Forzar que el toast no se estire a lo alto ni a lo ancho de la pantalla */
+.swal2-toast-custom {
+  width: auto !important;
+  max-width: 350px !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 12px 16px !important;
+  box-sizing: border-box !important;
+}
